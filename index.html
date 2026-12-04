@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#000000" />
+  <title>DAREEN &amp; AZZAM — forever</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="stage" aria-label="Animated code-art lily bouquet with letters D and A">
+    <canvas id="bouquet-canvas"></canvas>
+
+    <!-- Local background audio (replace song.mp3 in the root folder with your track) -->
+    <audio id="bg-music" src="song.mp3" loop autoplay preload="auto"></audio>
+
+    <div class="music-dock">
+      <button
+        id="music-toggle"
+        class="music-btn"
+        type="button"
+        aria-label="Play Music"
+        aria-pressed="false"
+      >
+        <span class="equalizer" aria-hidden="true">
+          <span></span><span></span><span></span><span></span>
+        </span>
+        <span class="music-label">🎵 Play Music</span>
+      </button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
